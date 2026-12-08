@@ -1,5 +1,7 @@
 # payroll-calculator-lite
 
+[![Tests](https://github.com/xx6708603-sys/payroll-calculator-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/xx6708603-sys/payroll-calculator-lite/actions/workflows/tests.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
+
 零依赖 Python 薪资计算工具：工资构成、加班费、中国个税月度测算、可配置社保公积金、文本/Markdown 工资条、月度薪资汇总。Python 3.11+，MIT 许可证。
 
 > 重要口径：本工具是薪资**测算**工具，不是税务申报工具。个税按月度综合所得预扣预缴税率表做单月测算（应纳税所得额 = 应发合计 − 个人社保公积金 − 5000 元基本减除费用 − 专项附加扣除），未实现居民累计预扣法跨月累计、年度汇算清缴与申报逻辑；社保公积金默认比例与基数上下限仅为示例，实际以当地社保与公积金管理部门公布政策为准。正式发薪与申报前请以国家税务总局及当地政策复核。
