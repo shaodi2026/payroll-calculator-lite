@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "payroll-calculator-lite"
+version = "0.1.0"
+description = "Zero-dependency payroll calculation: salary composition, China monthly income tax measurement, configurable social insurance & housing fund, payslips, and monthly summaries."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "payroll-calculator-lite contributors" }]
+keywords = ["payroll", "salary", "income-tax", "social-insurance", "payslip", "china"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
