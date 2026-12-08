@@ -178,3 +178,21 @@ PYTHONPATH=src python3 -m unittest discover -s tests -v
 ## 许可证
 
 MIT，见 [LICENSE](LICENSE)。
+
+
+## FAQ
+### How do I calculate monthly payroll with China individual income tax?
+
+Build an EmployeePayInput (base salary, overtime pay, bonus, allowances, special additional deductions) and call calculate_payroll. It applies the monthly withholding brackets (3%-45% with quick deductions) on taxable income = gross - personal social insurance/housing fund - 5000 basic deduction - special additional deductions, then returns gross, tax, net pay, and employer cost.
+### How is overtime pay calculated?
+
+calculate_overtime_pay(hourly_rate, weekday_hours, weekend_hours, holiday_hours) applies 150% / 200% / 300% multipliers by default; the multipliers are configurable if your company policy differs.
+### Can I use my city's social insurance rates?
+
+Yes. Personal and employer rates for pension, medical, unemployment, and housing fund — plus contribution base floors and caps — are all configuration. The shipped defaults (e.g. personal pension 8%, medical 2%, unemployment 0.5%, housing fund 7%) are examples; set them to your local policy before real payroll.
+### Is this a tax filing tool?
+
+No. It is a single-month estimation tool: it does not implement cumulative withholding across months, annual settlement, or filing. Use it to plan and double-check payroll, then file through official channels with current local rules.
+---
+
+*Need this adapted to your files and rules, or done for you? Custom service: [Data Cleaning — Excel/CSV to analysis-ready files](https://www.fiverr.com/dishaodev/clean-your-messy-excel-or-csv-data-and-return-a-tidy-analysis-ready-file) (from $30). Related open-source tools: [attendance-tracker-lite](https://github.com/xx6708603-sys/attendance-tracker-lite), [expense-tracker-pro](https://github.com/xx6708603-sys/expense-tracker-pro), [onboarding-checklist-kit](https://github.com/xx6708603-sys/onboarding-checklist-kit).*

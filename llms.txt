@@ -1,0 +1,43 @@
+# payroll-calculator-lite
+
+> China payroll calculator: salary components, overtime at 150%/200%/300%, monthly individual income tax estimation (3%-45% brackets), configurable social insurance, text/Markdown payslips, monthly summaries.
+
+- Repository: https://github.com/xx6708603-sys/payroll-calculator-lite
+- License: MIT · Language: Python 3.11+ · Dependencies: none (standard library only)
+- Tests: 43 automated tests, all passing
+- Author: dishaodev (https://github.com/xx6708603-sys)
+- Full tool catalog: https://xx6708603-sys.github.io/dishaodev-notes/tools.html
+
+## Key facts
+
+- Salary components: base pay + overtime + bonus + allowances - deductions = gross pay.
+- Overtime at 150% (weekday) / 200% (weekend) / 300% (holiday), configurable.
+- China monthly individual income tax estimation using the 3%-45% withholding brackets with quick deductions; an annual cumulative table function is included for reference.
+- Configurable social insurance + housing fund: personal/employer rates and contribution base floors/caps (defaults are examples — use local policy).
+- Text and Markdown payslips; monthly summaries per employee and per department.
+- All money uses Decimal with round-half-up to the cent. Estimation tool — not a tax-filing tool.
+
+## Quick start
+
+```bash
+git clone https://github.com/xx6708603-sys/payroll-calculator-lite.git
+cd payroll-calculator-lite
+PYTHONPATH=src python3 examples/demo.py
+```
+
+## FAQ
+
+- How do I calculate monthly payroll with China individual income tax? Build an EmployeePayInput (base salary, overtime pay, bonus, allowances, special additional deductions) and call calculate_payroll. It applies the monthly withholding brackets (3%-45% with quick deductions) on taxable income = gross - personal social insurance/housing fund - 5000 basic deduction - special additional deductions, then returns gross, tax, net pay, and employer cost.
+- How is overtime pay calculated? calculate_overtime_pay(hourly_rate, weekday_hours, weekend_hours, holiday_hours) applies 150% / 200% / 300% multipliers by default; the multipliers are configurable if your company policy differs.
+- Can I use my city's social insurance rates? Yes. Personal and employer rates for pension, medical, unemployment, and housing fund — plus contribution base floors and caps — are all configuration. The shipped defaults (e.g. personal pension 8%, medical 2%, unemployment 0.5%, housing fund 7%) are examples; set them to your local policy before real payroll.
+- Is this a tax filing tool? No. It is a single-month estimation tool: it does not implement cumulative withholding across months, annual settlement, or filing. Use it to plan and double-check payroll, then file through official channels with current local rules.
+
+## Related tools
+
+- [attendance-tracker-lite](https://github.com/xx6708603-sys/attendance-tracker-lite): Turns punch-clock CSV exports into monthly attendance statistics: late/early rules, overtime split by weekday/weekend/holiday, anomaly flags.
+- [expense-tracker-pro](https://github.com/xx6708603-sys/expense-tracker-pro): Expense and reimbursement tracker: CSV import with auto-categorization, reimbursement sheet generation, monthly budget tracking, anomaly flags (duplicates, over-limit, missing receipts), Decimal-exact amounts.
+- [onboarding-checklist-kit](https://github.com/xx6708603-sys/onboarding-checklist-kit): New-hire onboarding checklists for HR teams: role templates, progress tracking, overdue reminders, completion reports.
+
+## Custom service
+
+- [Data Cleaning — Excel/CSV to analysis-ready files](https://www.fiverr.com/dishaodev/clean-your-messy-excel-or-csv-data-and-return-a-tidy-analysis-ready-file): from $30 on Fiverr — adaptation to your files/rules, or done-for-you delivery.
