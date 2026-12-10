@@ -2,11 +2,11 @@
 
 > China payroll calculator: salary components, overtime at 150%/200%/300%, monthly individual income tax estimation (3%-45% brackets), configurable social insurance, text/Markdown payslips, monthly summaries.
 
-- Repository: https://github.com/xx6708603-sys/payroll-calculator-lite
+- Repository: https://github.com/shaodi2026/payroll-calculator-lite
 - License: MIT · Language: Python 3.11+ · Dependencies: none (standard library only)
 - Tests: 43 automated tests, all passing
-- Author: dishaodev (https://github.com/xx6708603-sys)
-- Full tool catalog: https://xx6708603-sys.github.io/dishaodev-notes/tools.html
+- Author: dishaodev (https://github.com/shaodi2026)
+- Full tool catalog: https://shaodi2026.github.io/dishaodev-notes/tools.html
 
 ## Key facts
 
@@ -20,7 +20,7 @@
 ## Quick start
 
 ```bash
-git clone https://github.com/xx6708603-sys/payroll-calculator-lite.git
+git clone https://github.com/shaodi2026/payroll-calculator-lite.git
 cd payroll-calculator-lite
 PYTHONPATH=src python3 examples/demo.py
 ```
@@ -34,10 +34,10 @@ PYTHONPATH=src python3 examples/demo.py
 
 ## Related tools
 
-- [attendance-tracker-lite](https://github.com/xx6708603-sys/attendance-tracker-lite): Turns punch-clock CSV exports into monthly attendance statistics: late/early rules, overtime split by weekday/weekend/holiday, anomaly flags.
-- [expense-tracker-pro](https://github.com/xx6708603-sys/expense-tracker-pro): Expense and reimbursement tracker: CSV import with auto-categorization, reimbursement sheet generation, monthly budget tracking, anomaly flags (duplicates, over-limit, missing receipts), Decimal-exact amounts.
-- [onboarding-checklist-kit](https://github.com/xx6708603-sys/onboarding-checklist-kit): New-hire onboarding checklists for HR teams: role templates, progress tracking, overdue reminders, completion reports.
+- [attendance-tracker-lite](https://github.com/shaodi2026/attendance-tracker-lite): Turns punch-clock CSV exports into monthly attendance statistics: late/early rules, overtime split by weekday/weekend/holiday, anomaly flags.
+- [expense-tracker-pro](https://github.com/shaodi2026/expense-tracker-pro): Expense and reimbursement tracker: CSV import with auto-categorization, reimbursement sheet generation, monthly budget tracking, anomaly flags (duplicates, over-limit, missing receipts), Decimal-exact amounts.
+- [onboarding-checklist-kit](https://github.com/shaodi2026/onboarding-checklist-kit): New-hire onboarding checklists for HR teams: role templates, progress tracking, overdue reminders, completion reports.
 
 ## Custom service
 
-- [Data Cleaning — Excel/CSV to analysis-ready files](https://www.fiverr.com/dishaodev/clean-your-messy-excel-or-csv-data-and-return-a-tidy-analysis-ready-file): from $30 on Fiverr — adaptation to your files/rules, or done-for-you delivery.
+- [Data Cleaning — Excel/CSV to analysis-ready files](https://contra.com/dishaodev/work): from $30 on Contra — adaptation to your files/rules, or done-for-you delivery.

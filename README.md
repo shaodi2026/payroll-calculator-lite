@@ -1,6 +1,6 @@
 # payroll-calculator-lite
 
-[![Tests](https://github.com/xx6708603-sys/payroll-calculator-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/xx6708603-sys/payroll-calculator-lite/actions/workflows/tests.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
+[![Tests](https://github.com/shaodi2026/payroll-calculator-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/shaodi2026/payroll-calculator-lite/actions/workflows/tests.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 
 零依赖 Python 薪资计算工具：工资构成、加班费、中国个税月度测算、可配置社保公积金、文本/Markdown 工资条、月度薪资汇总。Python 3.11+，MIT 许可证。
 
@@ -197,4 +197,4 @@ Yes. Personal and employer rates for pension, medical, unemployment, and housing
 No. It is a single-month estimation tool: it does not implement cumulative withholding across months, annual settlement, or filing. Use it to plan and double-check payroll, then file through official channels with current local rules.
 ---
 
-*Need this adapted to your files and rules, or done for you? Custom service: [Data Cleaning — Excel/CSV to analysis-ready files](https://www.fiverr.com/dishaodev/clean-your-messy-excel-or-csv-data-and-return-a-tidy-analysis-ready-file) (from $30). Related open-source tools: [attendance-tracker-lite](https://github.com/xx6708603-sys/attendance-tracker-lite), [expense-tracker-pro](https://github.com/xx6708603-sys/expense-tracker-pro), [onboarding-checklist-kit](https://github.com/xx6708603-sys/onboarding-checklist-kit).*
+*Need this adapted to your files and rules, or done for you? Custom service: [Data Cleaning — Excel/CSV to analysis-ready files](https://contra.com/dishaodev/work) (from $30). Related open-source tools: [attendance-tracker-lite](https://github.com/shaodi2026/attendance-tracker-lite), [expense-tracker-pro](https://github.com/shaodi2026/expense-tracker-pro), [onboarding-checklist-kit](https://github.com/shaodi2026/onboarding-checklist-kit).*
